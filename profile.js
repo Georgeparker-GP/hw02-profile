@@ -1,7 +1,7 @@
 // profile.js - my profile card 
 const firstName = "Giga" ; 
 const city = "Poti" ; 
-let age = 19 ; 
+let age = 32 ; 
 let sessionsDone = 1 ;
 let isStudent = true ; 
 
